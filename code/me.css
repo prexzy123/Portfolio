@@ -1,0 +1,89 @@
+*{
+margin:0px;
+padding:0px;
+box-sizing:border-box;
+font-family:sans-serif;
+}
+body{
+	background:#1f242d;
+}
+a{
+color:#fff;
+text-decoration:none;	
+	
+}
+.nail{
+position:fixed;
+left:0px;
+top:0px;
+width:100%;
+padding:25px 9%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:100;
+}
+.nail.logo{
+	font-size:30px;
+	font-weight:700;
+}
+.nail ul{
+display:flex;	
+}
+.nail ul li{
+	list-style:none;
+	margin-left:35px;
+}
+.nail ul li a{
+	font-size:20px;
+	font-weight:500;
+}
+.nail ul li:hover a,
+.nail ul li.active a {
+
+	color:#7cf03d;
+	
+}
+.home{
+display:flex;
+align-items:center;
+height:100vh;
+padding:60px 9% 0;
+color:#fff;	
+}
+.home-info h1{
+font-size:55px;	
+}
+.home-info h2{
+font-size:32px;
+margin-top:-10px;	
+}
+.home-info p{
+	font-size:15px;
+	margin:10px 0 25px;
+	
+}
+.home-info.btn-sci{
+display:flex;
+align-items:center;
+}
+.btn{
+display:inline-block;
+padding:10px 30px;
+background:#7cf03d;
+border:2px solid #7cf03d;
+border-radius:40px;
+box-shadow:0 0 10px #7cf03d;
+font-size:16px;
+color:#1f242d;
+font-weight:600;	
+}
+.btn:hover{
+	background:transparent;
+	color:#7cf03d;
+	box-shadow:none;
+}
+.home-info.btn-sci.sci{
+	margin-left:20px;
+}
